@@ -1,0 +1,6 @@
+{
+  "phaseLimitSeconds": 150,
+  "startingOrder": 0,
+  "targetParticipants": 24,
+  "trialCount": 8
+}
