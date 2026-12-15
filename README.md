@@ -1,38 +1,40 @@
 # Wayfield
 
-Navigacija vas je dovela do cilja. Biste li se znali vratiti na polazište bez nje?
+How much of a route do you remember once the directions disappear?
 
-Wayfield je HCI eksperiment o snalaženju u virtualnom gradu. Uspoređuje četiri načina navigacije i prati koliko brzo sudionici stignu do odredišta, kako se vraćaju na polazište i koliko precizno pamte lokaciju cilja.
+Wayfield is a browser-based HCI study of navigation and spatial memory in a small 3D town. It compares four ways of giving directions. The study measures how quickly people reach a destination, whether they can find their way back, and how accurately they remember where they went.
 
-**[Pokreni Wayfield](https://patrik157.github.io/wayfield-navigation-study/)** · Hrvatski i engleski · 20–25 minuta
+**[Open Wayfield](https://patrik157.github.io/wayfield-navigation-study/)** · English and Croatian · 20–25 minutes
 
-## Sudjelovanje
+## Taking part
 
-Otvorite poveznicu na računalu, odaberite jezik i nastavite kao gost. Nakon kratke vježbe slijedi osam zadataka. Svako sučelje isprobat ćete dvaput, jednom na jednostavnoj i jednom na složenoj karti. Redoslijed se mijenja među sudionicima.
+Open Wayfield on a computer, choose a language, and select **Continue as guest**. After a short practice, you’ll complete eight routes. You’ll use each interface twice, once on a simple street layout and once on a more complex one. The order varies across participants.
 
-| Sučelje | Što vidite tijekom odlaska |
+| Interface | What you see on the way out |
 | --- | --- |
-| Minikarta | Grad odozgo, svoj položaj, smjer pogleda i odredište |
-| Lebdeća oznaka | Oznaku cilja vidljivu i kad ga zaklanjaju zgrade |
-| Navigacijska staza | Liniju na tlu koja prati najkraći prohodan put |
-| Strelice smjera | Uputu za sljedeće skretanje |
+| Minimap | A bird’s-eye view of the town showing your position, heading, and destination |
+| Floating waypoint | A marker pointing toward the destination, even when buildings block the view |
+| Navigation trail | A line on the ground following the shortest walkable route |
+| Directional arrows | A cue for the next turn |
 
-Za kretanje koristite **WASD**, za pogled **miš**, a za pauzu **Esc**. Ako je istraživač odabrao kontroler, upute u aplikaciji prilagodit će se tom odabiru.
+Move with **WASD**, look around with the **mouse**, and press **Esc** to pause. If the researcher has assigned a controller, the study will show the corresponding controls.
 
-Za sudjelovanje je potrebno unijeti ime i prezime. Istraživač ih može povezati s odgovorima i snimljenim putanjama. Nakon završne ankete pričekajte potvrdu da su rezultati poslani.
+Guest sessions record your first name and surname alongside your responses and movement data. After the final questionnaire, keep the page open until you see confirmation that your responses were sent.
 
-## Pregled rezultata
+## Exploring the results
 
-Nakon administratorske prijave otvorite **Analitiku**. Za usporedbu povrataka nakon različitih načina navigacije odaberite **Povratak** i ostavite uključena sva četiri sučelja. U kartici **Sudionici** možete otvoriti pojedinu šetnju, a u **Anketi** provjeriti koliko se često omiljeno sučelje poklopilo s najbržim.
+Sign in as a researcher and open **Analytics**. To compare how well people found their way back, select **Return** and leave all four interfaces selected. By default, the return and memory scores exclude trials where the participant ran out of time on the way out.
 
-![Usporedba vremena dolaska i toplinska karta kretanja u Wayfieldu](docs/analitika.png)
+![Wayfield Analytics showing arrival times by interface and a movement heatmap](docs/analytics.png)
 
-*Prikaz koristi izmišljene podatke iz 24 probne sesije.*
+*The screenshot uses 24 simulated sessions. The values are for demonstration only.*
 
-Toplinska karta prikazuje koliko su se dugo sudionici zadržavali u pojedinim dijelovima grada. Svako polje pokriva 2 × 2 metra. Za kartu se uvijek koristi jedan raspored ulica.
+The heatmap shows the total time people spent in each 2 × 2 m cell. Use the dropdown above the map to explore one street layout at a time. Switch to **Paths** to see individual walks.
 
-Za daljnju analizu dostupni su CSV s odabranim šetnjama i sažetak po sučelju. Kartu možete preuzeti kao SVG, a trenutačni prikaz ispisati ili spremiti kao PDF.
+In **Participants**, expand a session to inspect a walk or exclude selected sessions from the analysis. Excluding a session leaves its original record intact. The **Survey** tab compares confidence with return success and shows how often a participant’s favorite interface was also their fastest.
 
-## Tehnički detalji
+Download the filtered walks or the summary by interface as CSV. You can also save the map as an SVG or print the current view to PDF.
 
-Aplikacija radi u pregledniku. Sučelje je napisano u Reactu i TypeScriptu, 3D prikaz koristi Three.js, a za kretanje i sudare koristi se Rapier. GitHub Pages poslužuje aplikaciju. Rezultati gostiju spremaju se u Supabase, dok lokalne probne sesije ostaju u pregledniku istraživača.
+## How it runs
+
+Wayfield uses React and TypeScript, with Three.js for rendering and Rapier for movement and collisions. GitHub Pages serves the app. Guest results go to Supabase. Sessions started with **Start local session** stay in the researcher’s browser.
