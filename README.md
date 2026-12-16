@@ -4,11 +4,18 @@ How much of a route do you remember once the directions disappear?
 
 Wayfield is a browser-based HCI study of navigation and spatial memory in a small 3D town. It compares four ways of giving directions. The study measures how quickly people reach a destination, whether they can find their way back, and how accurately they remember where they went.
 
-**[Open Wayfield](https://patrik157.github.io/wayfield-navigation-study/)** · English and Croatian · 20–25 minutes
+**[Open Wayfield](https://patrik157.github.io/wayfield-navigation-study/)** · English and Croatian
 
 ## Taking part
 
-Open Wayfield on a computer, choose a language, and select **Continue as guest**. After a short practice, you’ll complete eight routes. You’ll use each interface twice, once on a simple street layout and once on a more complex one. The order varies across participants.
+Open Wayfield on a computer, choose a language, and select **Continue as guest**. The consent screen gives you a time estimate before you start. You’ll practise walking and placing a pin on a map.
+
+| Study | Routes | Estimated time |
+| --- | --- | --- |
+| Standard (V2) | Eight routes, one per interface and street layout difficulty | 20–25 min |
+| Extended (V3) | Two blocks of eight routes with different starting points and destinations | 35–45 min |
+
+On each route, follow the assigned interface to the destination. Then walk back from memory and mark the destination on a map. In the extended study, you’ll also pick out objects you remember after each block. There’s time for a break between blocks.
 
 | Interface | What you see on the way out |
 | --- | --- |
@@ -19,7 +26,13 @@ Open Wayfield on a computer, choose a language, and select **Continue as guest**
 
 Move with **WASD**, look around with the **mouse**, and press **Esc** to pause. If the researcher has assigned a controller, the study will show the corresponding controls.
 
-Guest sessions record your first name and surname alongside your responses and movement data. After the final questionnaire, keep the page open until you see confirmation that your responses were sent.
+Guest sessions record your first name and surname alongside your responses and movement data. The extended study also records when an object is visible to the game camera. After the final questionnaire, keep the page open until you see confirmation that your responses were sent.
+
+## Running a study
+
+In **Configuration**, choose a protocol and the controls for new participants. Turn on **Pilot mode** for a rehearsal and turn it off before collecting the main sample. Pilot sessions have their own assignment sequence and results filter. Changing settings leaves registered sessions on their original protocol.
+
+Each block covers all four interfaces on both simple and complex routes. Across eight consecutive assignments, every condition appears once in each position within a block. For the extended study, check the timing with a few pilot participants before scheduling sessions.
 
 ## Exploring the results
 
@@ -32,6 +45,10 @@ Sign in as a researcher and open **Analytics**. To compare how well people found
 The heatmap shows the total time people spent in each 2 × 2 m cell. Use the dropdown above the map to explore one street layout at a time. Switch to **Paths** to see individual walks.
 
 In **Participants**, expand a session to inspect a walk or exclude selected sessions from the analysis. Excluding a session leaves its original record intact. The **Survey** tab compares confidence with return success and shows how often a participant’s favorite interface was also their fastest.
+
+Open a recorded walk to play it back on the map. The blue dashed line shows the other direction. Select an event to jump to a wrong turn or to the moment a flag appeared.
+
+**Study analysis** shows the results by trial, paired interface comparisons, and recording warnings. For V3, it also compares the two blocks and reports object recognition and false alarms. A visible object may still have gone unnoticed. The study does not track eye movements.
 
 Download the filtered walks or the summary by interface as CSV. You can also save the map as an SVG or print the current view to PDF.
 
