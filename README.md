@@ -34,6 +34,17 @@ In **Configuration**, choose a protocol and the controls for new participants. T
 
 Each block covers all four interfaces on both simple and complex routes. Across eight consecutive assignments, every condition appears once in each position within a block. For the extended study, check the timing with a few pilot participants before scheduling sessions.
 
+## Trying the experiment
+
+Choose **Try a test run** on the welcome screen to walk through the full study without using a participant slot. The researcher can see your name and responses under **Simulations → Human tested**. Use **Continue as guest** when you are taking part in the actual study.
+
+Researchers can open **Simulations** to test either protocol without changing the guest settings.
+
+- **Watch live** shows one automated session in 3D at normal speed or up to 8×. Switch off automatic walking or random answers to handle that part yourself.
+- **Instant batch** generates up to 1,000 sessions without opening the 3D view. Select a record to replay a walk or open **Simulation analytics** to inspect the group.
+
+Simulations have their own storage, charts and CSV exports. They never enter the main or pilot results. The automated walker follows the route planner with some variation in speed, pauses and backtracking. Its answers are random. These runs are useful for testing the software and cannot establish how people navigate.
+
 ## Exploring the results
 
 Sign in as a researcher and open **Analytics**. To compare how well people found their way back, select **Return** and leave all four interfaces selected. By default, the return and memory scores exclude trials where the participant ran out of time on the way out.
