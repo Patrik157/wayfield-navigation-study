@@ -28,6 +28,8 @@ On each route, follow the assigned interface to the destination. Then walk back 
 
 Move with **WASD**, look around with the **mouse**, and press **Esc** to pause. If the researcher has assigned a controller, the study will show the corresponding controls.
 
+The last survey screen asks you to rank the four interfaces. Select your favorite first and your least favorite last. Select a card again to remove it, or use **Clear ranking** to start over. Check your order before choosing **Finish study**.
+
 Guest sessions record your first name and surname alongside your responses and movement data. The extended study also records when an object is visible to the game camera. After the final questionnaire, keep the page open until you see confirmation that your responses were sent.
 
 ## Running a study
@@ -57,7 +59,7 @@ Sign in as a researcher and open **Analytics**. To compare how well people found
 
 The heatmap shows the total time people spent in each 2 × 2 m cell. Use the dropdown above the map to explore one street layout at a time. Switch to **Paths** to see individual walks.
 
-In **Participants**, expand a session to inspect a walk or exclude selected sessions from the analysis. Excluding a session leaves its original record intact. The **Survey** tab compares confidence with return success and shows how often a participant’s favorite interface was also their fastest.
+In **Participants**, expand a session to see the participant’s ranking and inspect a walk. Excluding a session leaves its original record intact. The **Survey** tab shows the number of votes for each place and the mean rank for each interface. It also compares confidence with return success and shows how often a participant’s favorite interface was their fastest. Earlier surveys without a full ranking still count toward favorite votes.
 
 Open a recorded walk to play it back on the map. The blue dashed line shows the other direction. Select an event to jump to a wrong turn or to the moment a flag appeared.
 
