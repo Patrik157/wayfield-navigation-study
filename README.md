@@ -8,12 +8,14 @@ Wayfield is a browser-based HCI study of navigation and spatial memory in a smal
 
 ## Taking part
 
-Open Wayfield on a computer, choose a language, and select **Continue as guest**. The consent screen gives you a time estimate before you start. You’ll practise walking and placing a pin on a map.
+Open Wayfield on a computer, choose a language, and select **Continue as guest**. You’ll practise walking, turning and placing a pin on a map. Then you’ll try each navigation tool for 30 seconds in a small practice town. A new destination appears each time you arrive. Pausing stops the countdown.
+
+The four practice rounds take two minutes of active time in total. Their order is random. The study saves the order and the time allotted to each tool, but no practice paths or scores. The estimates below include practice.
 
 | Study | Routes | Estimated time |
 | --- | --- | --- |
-| Standard (V2) | Eight routes, one per interface and street layout difficulty | 20–25 min |
-| Extended (V3) | Two blocks of eight routes with different starting points and destinations | 35–45 min |
+| Standard (V2) | Eight routes, one per interface and street layout difficulty | 25–30 min |
+| Extended (V3) | Two blocks of eight routes with different starting points and destinations | 40–50 min |
 
 On each route, follow the assigned interface to the destination. Then walk back from memory and mark the destination on a map. In the extended study, you’ll also pick out objects you remember after each block. There’s time for a break between blocks.
 
